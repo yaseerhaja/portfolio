@@ -1017,10 +1017,45 @@
                 <div class="section__head reveal">
                     <span class="section__eyebrow">05 &mdash; Side projects</span>
                     <h2 class="section__title" id="projectsTitle" data-split>Things I build on my own time</h2>
-                    <p class="section__note">Six projects I run outside work, each one solving a problem I actually had. They live in private repositories, so there is nothing to click through to &mdash; each carries a recording instead, and I am happy to walk through any of them.</p>
+                    <p class="section__note">Seven projects I run outside work, each one solving a problem I actually had. They live in private repositories, so there is nothing to click through to &mdash; each carries a recording instead, and I am happy to walk through any of them.</p>
                 </div>
 
                 <ul class="projects reveal">
+                    <li class="proj">
+                        <figure class="proj__media">
+                            <video class="proj__video" controls preload="metadata" playsinline muted
+                                   width="1280" height="720"
+                                   aria-describedby="houseBuilderVideoNote"
+                                   src="video/house-builder-3d-demo.mp4#t=10">
+                                <a class="link" href="video/house-builder-3d-demo.mp4">Download the House Builder 3D demo recording (MP4)</a>
+                            </video>
+                            <figcaption class="proj__caption" id="houseBuilderVideoNote">
+                                Thirty-five-second tour, no audio, in four steps: approving the 2D
+                                floor plan, lifting the floors apart one by one, walking through the
+                                rooms with doors opening on approach, and a budget slider taking the
+                                house from ground floor only to everything built.
+                            </figcaption>
+                        </figure>
+                        <div class="proj__head">
+                            <h3 class="proj__name">House Builder 3D</h3>
+                            <span class="proj__badge">Private</span>
+                        </div>
+                        <p class="proj__desc">
+                            A Claude skill that designs a house with you and then builds it as a 3D
+                            model you can walk through in the browser. It asks about the plot, road,
+                            rooms and budget, draws a 2D floor plan for every floor and waits for
+                            approval before writing any 3D code. The finished page has a guided tour,
+                            keyboard walking, doors that open as you reach them, an evening view and a
+                            budget slider that adds or removes features. A Playwright script checks the
+                            finished model and takes the screenshots.
+                        </p>
+                        <div class="tags">
+                            <span class="tag"><svg class="tag__i" aria-hidden="true"><use href="#i-anthropic"/></svg>Claude skill</span><span class="tag"><svg class="tag__i" aria-hidden="true"><use href="#i-threedotjs"/></svg>three.js</span>
+                            <span class="tag"><svg class="tag__i" aria-hidden="true"><use href="#i-javascript"/></svg>JavaScript</span><span class="tag"><svg class="tag__i" aria-hidden="true"><use href="#i-python"/></svg>Python</span>
+                            <span class="tag"><svg class="tag__i" aria-hidden="true"><use href="#i-generic"/></svg>Playwright</span>
+                        </div>
+                    </li>
+
                     <li class="proj">
                         <figure class="proj__media">
                             <video class="proj__video" controls preload="metadata" playsinline muted
